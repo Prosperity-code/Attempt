@@ -1,69 +1,64 @@
 # 📊 每日 AI 动态与 GitHub 热榜（2026-12-12）
 
-> 数据统计：GitHub 热榜 5 项 · AI 动态 5 条 · 中文介绍由 DeepSeek 生成
+> 数据统计：GitHub 热榜 5 项 · AI 动态 4 条 · 中文介绍由 DeepSeek 生成
 
 ## 一、GitHub 开源项目热度榜 TOP5
 
-### 1. tiann/iDroid  ⭐ 7,406
-**语言**: C++ ｜ **Stars**: 7,406 ｜ **Forks**: 799
-**这是什么**: 这是一个让安卓应用能在苹果设备上运行的工具。简单说，它相当于在 iPhone 或 iPad 里装了一个“安卓模拟器”，打开应用就像打开普通 iOS 应用一样。
-**能用来做什么**: 可以用来在苹果手机上体验只有安卓版的游戏或软件，比如某些安卓独占的小工具、游戏等。
-**适用领域**: 移动应用开发、跨平台兼容测试、手机玩机爱好者
-**对新手有什么帮助**: 适合想了解“不同手机系统如何互相兼容”的新手，能直观看到跨系统运行应用是怎么回事。
+### 1. tiann/iDroid  ⭐ 9,561
+**语言**: C++ ｜ **Stars**: 9,561 ｜ **Forks**: 1,016
+**这是什么**: 这是一个让你在安卓手机上直接运行 iOS 应用的工具。它通过模拟 iOS 环境，让你无需苹果设备也能体验 iOS 软件。
+**能用来做什么**: 适合想在安卓手机上使用 iOS 独占应用（如某些游戏或社交软件）的用户。
+**适用领域**: 移动应用开发、跨平台兼容、手机系统定制
+**对新手有什么帮助**: 对新手来说，可以了解不同手机系统之间的兼容原理，但安装配置有一定门槛，适合喜欢折腾的玩家。
 🔗 [项目地址](https://github.com/tiann/iDroid)
 
-### 2. HKUDS/Game-Anything  ⭐ 6,163
-**语言**: JavaScript ｜ **Stars**: 6,163 ｜ **Forks**: 573
-**这是什么**: 这是一个把“玩游戏”和“学习知识”结合起来的开源项目。它通过小游戏的形式，让用户在玩的过程中接触和学习各种内容。
-**能用来做什么**: 可以用来做趣味学习工具，比如在课堂上用游戏帮学生记知识，或者自己边玩边学新概念。
-**适用领域**: 教育科技、游戏化学习、网页互动开发
-**对新手有什么帮助**: 适合零基础了解“游戏化学习”怎么做，也能直接拿来当边玩边学的入门小工具。
+### 2. HKUDS/Game-Anything  ⭐ 6,416
+**语言**: JavaScript ｜ **Stars**: 6,416 ｜ **Forks**: 600
+**这是什么**: 这是一个通过玩游戏来学习各种知识的项目，把游戏和学习结合在一起。它可能包含一些互动游戏，让学习过程更有趣。
+**能用来做什么**: 适合教育场景，比如用游戏化方式学习编程或科学知识。
+**适用领域**: 教育科技、游戏化学习、在线教育
+**对新手有什么帮助**: 对新手来说，可以通过玩游戏轻松入门新知识，降低学习枯燥感。
 🔗 [项目地址](https://github.com/HKUDS/Game-Anything)
 
-### 3. RitOnchain/awesome-claude-trading  ⭐ 4,319
-**语言**: Python ｜ **Stars**: 4,319 ｜ **Forks**: 642
-**这是什么**: 这是一个资源清单，专门收集和 Claude（一个 AI 助手）相关的交易类资料。它本身不是软件，而是一份整理好的“资料导航”。
-**能用来做什么**: 可以用来快速找到用 AI 辅助做交易分析、策略研究的教程、工具和文章。
-**适用领域**: 量化交易、AI 辅助投资、金融科技学习
-**对新手有什么帮助**: 适合对 AI 交易感兴趣的新手，帮你省去到处搜资料的时间，直接按清单入门。
-🔗 [项目地址](https://github.com/RitOnchain/awesome-claude-trading)
-
-### 4. 51bodila/all-uncensored-ai  ⭐ 4,188
-**语言**: Python ｜ **Stars**: 4,188 ｜ **Forks**: 410
-**这是什么**: 这是一个帮你把“无内容限制的 AI”装到自己电脑或手机上的工具。它用一条命令自动检测你的设备、挑选最合适的模型，并在 Ollama 里安装和调好。
-**能用来做什么**: 可以在自己设备上离线运行 AI 对话，不联网、不花钱，适合想私密使用 AI 的人。
-**适用领域**: 本地 AI 部署、隐私保护、个人助手应用
-**对新手有什么帮助**: 适合完全不懂编程的新手，一条命令就能拥有自己的离线 AI，不用配置复杂环境。
+### 3. 51bodila/all-uncensored-ai  ⭐ 5,534
+**语言**: Python ｜ **Stars**: 5,534 ｜ **Forks**: 562
+**这是什么**: 这是一个可以在你自己的电脑或手机上安装无审查 AI 的工具。它只用一条命令就能自动检测设备、选择最适合的模型并完成安装和调优，完全免费、离线且保护隐私。
+**能用来做什么**: 适合想要在本地运行 AI 对话、且不希望内容被过滤或联网的用户。
+**适用领域**: 本地 AI 部署、隐私保护、个人助手
+**对新手有什么帮助**: 对新手来说，可以一键拥有自己的 AI 助手，无需编程知识，还能学习 AI 模型的基本使用。
 🔗 [项目地址](https://github.com/51bodila/all-uncensored-ai)
 
-### 5. 51bodila/quant-trading-math  ⭐ 3,314
-**语言**: Python ｜ **Stars**: 3,314 ｜ **Forks**: 749
-**这是什么**: 这是一个讲量化交易背后数学原理的项目，分 10 个难度等级、50 个公式，并配有 148 个经过测试的 Python 函数。简单说，就是“交易机器人用到的数学课”。
-**能用来做什么**: 可以用来学习交易策略里的数学计算，或者直接调用里面的函数搭建自己的交易分析程序。
-**适用领域**: 量化交易、金融数学、Python 编程学习
-**对新手有什么帮助**: 适合想入门量化交易的新手，从公式到代码都有现成例子，还附带面试题帮助复习。
-🔗 [项目地址](https://github.com/51bodila/quant-trading-math)
+### 4. skuza-oss/vodka  ⭐ 4,863
+**语言**: HLSL ｜ **Stars**: 4,863 ｜ **Forks**: 475
+**这是什么**: 这是一个高性能的 Windows 兼容层，能让 Xbox Series 游戏在 Windows 电脑上运行，同时也是一个桌面启动器。
+**能用来做什么**: 适合想在 PC 上玩 Xbox 主机游戏的玩家，或者需要游戏启动管理工具的用户。
+**适用领域**: 游戏兼容、Windows 开发、主机游戏模拟
+**对新手有什么帮助**: 对新手来说，可以扩展 PC 的游戏库，但需要一定的动手能力来配置。
+🔗 [项目地址](https://github.com/skuza-oss/vodka)
+
+### 5. RitOnchain/awesome-claude-trading  ⭐ 4,400
+**语言**: Python ｜ **Stars**: 4,400 ｜ **Forks**: 653
+**这是什么**: 这是一个收集了 Claude 在交易领域相关资源的精选列表，包括工具、教程和案例。
+**能用来做什么**: 适合对 AI 辅助交易感兴趣的人，快速找到学习资料和实用工具。
+**适用领域**: 金融科技、量化交易、AI 应用
+**对新手有什么帮助**: 对新手来说，是一个了解 AI 如何用于交易的入门资源库，可以按图索骥学习。
+🔗 [项目地址](https://github.com/RitOnchain/awesome-claude-trading)
 
 ## 二、昨日 AI 领域动态
 
 ### Hacker News
 
-- **[Two House bills target open-weight AI with KYC checks and weight-release bans](https://twitter.com/superalesha/status/2130956967006908910)**（👍 210）
-  - 摘要：美国众议院两项法案拟对开放权重AI模型施加KYC身份核查和禁止发布模型权重的限制，若通过将显著收紧开源AI的监管环境，引发开源社区强烈关注。
-- **[Behind the Curtain: Unsafe AI Houses](https://www.axios.com/2026/12/10/ai-nsa-safety-offices)**（👍 26）
-  - 摘要：文章揭露部分AI公司内部存在安全隐患与治理不透明的问题，探讨这些“不安全AI之家”如何影响模型安全与公众信任，值得关注AI治理与问责机制。
+- **[Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)**（👍 2029）
+  - 摘要：讨论 Anthropic CEO Dario Amodei 是否通过推动 TRACE Act 来限制开源大模型，反映开源与闭源阵营在监管层面的持续博弈。
+- **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)**（👍 214）
+  - 摘要：介绍在大规模场景下用进化策略替代强化学习进行 LLM 微调的研究，为 RLHF 之外的后训练路线提供了一种更简单、可扩展的替代方案。
 
-### arXiv cs.AI
+### 量子位
 
-- **[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347v1)**
-  - 摘要：该论文提出MI-MMSearch，一个面向多图像场景的多模态智能体搜索基准，用于评估AI代理在复杂视觉信息检索中的能力，填补多图搜索评测的空白。
+- **[谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的](https://www.qbitai.com/2026/12/516661.html)**
+  - 摘要：谷歌发布新版 AlphaFold 模型，但与 DeepMind 的相关工作各自独立推进，显示两家在蛋白质结构预测上的路线分化与竞争。
 
 ### 新智元
 
-- **[谷歌Nano Banana 3来了！反杀GPT，全球免费用](https://aiera.com.cn/2026/12/10/other/admin/127453/%e8%b0%b7%e6%ad%8cnano-banana-3%e6%9d%a5%e4%ba%86%ef%bc%81%e5%8f%8d%e6%9d%80gpt%ef%bc%8c%e5%85%a8%e7%90%83%e5%85%8d%e8%b4%b9%e7%94%a8/)**
-  - 摘要：谷歌发布Nano Banana 3图像模型，宣称在多项能力上反超GPT系列并面向全球免费开放，反映图像生成领域竞争加剧及免费化趋势。
-
-### InfoQ 中文
-
-- **[从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？](https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&utm_medium=article)**
-  - 摘要：文章回顾CANN开源一年多来的演进，分析中国AI基础软件如何从被动适配走向原生共创，探讨国产AI软件生态跨越的关键拐点。
+- **[Anthropic秘密会议曝光：椭圆曲线加密或已被破解？NSA紧急介入](https://aiera.com.cn/2026/12/11/other/admin/127579/anthropic%e7%a7%98%e5%af%86%e4%bc%9a%e8%ae%ae%e6%9b%9d%e5%85%89%ef%bc%9a%e6%a4%ad%e5%9c%86%e6%9b%b2%e7%ba%bf%e5%8a%a0%e5%af%86%e6%88%96%e5%b7%b2%e8%a2%ab%e7%a0%b4%e8%a7%a3%ef%bc%9fnsa%e7%b4%a7/)**
+  - 摘要：报道 Anthropic 一场秘密会议引发的猜测：椭圆曲线加密可能已被破解、NSA 紧急介入，涉及 AI 与密码学安全的敏感话题，需谨慎看待其真实性。
